@@ -420,7 +420,7 @@
       <p>Élève ingénieur en <strong>3<sup>e</sup> année de génie informatique</strong> à l'<strong>École Nationale d'Ingénieurs de Carthage (ENICarthage)</strong>, je recherche un <strong>stage de fin d'études (PFE) pour 2027</strong>.</p>
       <p>Mes projets couvrent le développement Full-Stack (Angular, React, Spring Boot), l'IA générative (LLM, RAG, modèles de diffusion), la confiance numérique (signature électronique, intégrité, audit), les systèmes distribués et la haute disponibilité. J'aime transformer un besoin concret en une solution qui fonctionne, de l'API jusqu'à l'interface.</p>
       <div class="stats-row" id="stats">
-        <div class="stat-box"><div class="stat-number" data-count="14" data-suffix="">0</div><div class="stat-label">Projets</div></div>
+        <div class="stat-box"><div class="stat-number" data-count="15" data-suffix="">0</div><div class="stat-label">Projets</div></div>
         <div class="stat-box"><div class="stat-number" data-count="2" data-suffix="">0</div><div class="stat-label">Stages</div></div>
         <div class="stat-box"><div class="stat-number" data-count="7" data-suffix="">0</div><div class="stat-label">Certifications</div></div>
         <div class="stat-box"><div class="stat-number" data-count="3" data-suffix="">0</div><div class="stat-label">Langues</div></div>
@@ -619,6 +619,12 @@
 <script>
 /* ═══════════════ DONNÉES ═══════════════ */
 const PROJECTS = [
+  { id: 'cloudpilot', badge: 'Nouveau', imgs: ['images/cloudpilot-1.jpg','images/cloudpilot-2.jpg','images/cloudpilot-3.jpg','images/cloudpilot-4.jpg'],
+    name: 'CloudPilot — Système multi-agents IA pour un parc multi-cloud', date: 'Novembre 2026', cats: ['ia','infra','securite'],
+    desc: 'Une équipe d\'agents IA qui découvre, analyse et optimise un parc AWS, Azure et GCP (simulé) : un superviseur LangGraph coordonne les agents, et chaque action passe par des garde-fous avant d\'être appliquée.',
+    points: ['Superviseur LangGraph : agents inventaire, FinOps, sécurité, conformité, capacité, provisioning et reporting', 'Carte du parc et des dépendances dans Neo4j (requêtes Cypher : « qu\'est-ce qui casse si… »)', 'Garde-fous OPA (Rego) : action automatique, à valider ou interdite', 'Validation humaine : le graphe se met en pause (interrupt) et reprend même après un redémarrage', 'Exécution Terraform (plan puis apply) et piste d\'audit chaînée SHA-256 · 16 tests pytest + 6 tests Rego'],
+    tech: ['Python','LangGraph','LLM','Neo4j','OPA','Terraform','Streamlit'],
+    links: [{ url: 'https://github.com/Rached12364/CloudPilot', label: 'Voir le code' }] },
   { id: 'trustsign', badge: 'Nouveau', imgs: ['images/trustsign-1.jpg','images/trustsign-2.jpg','images/trustsign-3.jpg','images/trustsign-4.jpg'],
     name: 'TrustSign — Signature électronique PAdES et archivage probant', date: 'Novembre 2026', cats: ['securite','web'],
     desc: 'Plateforme de circuit de signature électronique : chaque signataire signe un PDF à son tour avec une vraie signature PAdES, puis le document est archivé dans un registre chaîné qui rend toute falsification détectable.',
@@ -702,10 +708,10 @@ const SKILLS = {
   'Langages': ['Java','Python','JavaScript','C','C++','SQL','Solidity'],
   'Frontend': ['React','Angular','TypeScript','HTML5','CSS3','Chart.js'],
   'Backend': ['Spring Boot','Spring Security','Spring Data JPA','FastAPI','JWT','WebSockets','JavaFX'],
-  'IA': ['LLM','RAG','Ollama','PyTorch','scikit-learn','Deep Learning','Gradio'],
+  'IA': ['LLM','RAG','LangGraph','Ollama','PyTorch','scikit-learn','Deep Learning','Gradio'],
   'Sécurité': ['PKI / X.509','PDFBox','BouncyCastle','SHA-256'],
   'Données': ['PostgreSQL','MySQL','InfluxDB','SQLite','Power BI','DAX','Power Query'],
-  'Infra & Outils': ['AWS','Docker','GitHub Actions','Linux','RHEL','HAProxy','Keepalived','VMware','Git','JUnit','Postman','Scrum']
+  'Infra & Outils': ['AWS','Terraform','Neo4j','OPA','Docker','GitHub Actions','Linux','RHEL','HAProxy','Keepalived','VMware','Git','JUnit','Postman','Scrum']
 };
 
 const EXP = [
